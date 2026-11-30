@@ -27,17 +27,17 @@ Dashboard Node-RED dipakai sebagai antarmuka kontrol jarak jauh untuk perangkat 
 
 | Level | Fitur | Link Wokwi |
 |---|---|---|
-| **1 - Dasar** | Suhu DHT22 tiap 5 detik, `ui_gauge` 0-50 °C, `ui_switch` LED (GPIO 2), status LED di `ui_text` | [Buka project](TEMPEL_LINK_WOKWI_LEVEL_1) |
-| **2 - Menengah** | Level 1 + `ui_slider` PWM 0-255, notifikasi merah saat suhu > 35 °C, alarm dari ESP32 | [Buka project](TEMPEL_LINK_WOKWI_LEVEL_2) |
-| **3 - Lanjutan (Bonus)** | Level 2 + buzzer (GPIO 4), servo (GPIO 13), mode AUTO/MANUAL, status semua aktuator | [Buka project](TEMPEL_LINK_WOKWI_LEVEL_3) |
+| **1 - Dasar** | Suhu DHT22 tiap 5 detik, `ui_gauge` 0-50 °C, `ui_switch` LED (GPIO 2), status LED di `ui_text` | [Buka project](https://wokwi.com/projects/482084640320841729) |
+| **2 - Menengah** | Level 1 + `ui_slider` PWM 0-255, notifikasi merah saat suhu > 35 °C, alarm dari ESP32 | [Buka project](https://wokwi.com/projects/482085721036080129) |
+| **3 - Lanjutan (Bonus)** | Level 2 + buzzer (GPIO 4), servo (GPIO 13), mode AUTO/MANUAL, status semua aktuator | [Buka project](https://wokwi.com/projects/482085912994761729) |
 
 ## Video demo
 
 | Level | Link |
 |---|---|
-| Level 1 | [Google Drive](TEMPEL_LINK_DRIVE_VIDEO_LEVEL_1) |
-| Level 2 | [Google Drive](TEMPEL_LINK_DRIVE_VIDEO_LEVEL_2) |
-| Level 3 | [Google Drive](TEMPEL_LINK_DRIVE_VIDEO_LEVEL_3) |
+| Level 1 | [Google Drive](https://drive.google.com/file/d/1fNcjT2uShVSbcXfJU_sMTTBSS5FUXkNS/view?usp=sharing) |
+| Level 2 | [Google Drive](https://drive.google.com/file/d/11FBhMOvXia_GJl33nkPoxBpJZkTf92pQ/view?usp=sharing) |
+| Level 3 | [Google Drive](https://drive.google.com/file/d/1b9HXxYqMYcXTF4KH8FaQGshKUfhlRKsF/view?usp=sharing) |
 
 ## Struktur repository
 
